@@ -1,0 +1,77 @@
+{
+  "outcome": "RPE",
+  "model": "relaxed_primary_plus_duration",
+  "prior_specification": {
+    "workout_FT_EMOM": "Normal(0, 0.75)",
+    "work_z": "Normal(0, 0.50)",
+    "duration_z": "Normal(0, 0.50)",
+    "cutpoints": "Normal(0, 2.50)",
+    "participant_sd": "Half-Normal(0, 1.25)"
+  },
+  "duration_standardization": {
+    "mean_min": 12.54577777777778,
+    "sd_min": 1.8566678258146814,
+    "n_session_rows": 75
+  },
+  "sigma_person": {
+    "q025": 0.778402975,
+    "median": 1.5108100000000002,
+    "q975": 2.341569
+  },
+  "vpc": {
+    "q025": 0.15552997500000001,
+    "median": 0.4096155,
+    "q975": 0.6249927999999999
+  },
+  "vpc_change_from_relaxed_primary_median": 0.038807499999999995,
+  "coefficients": {
+    "FT": {
+      "q025": 0.1713624,
+      "median": 1.00617,
+      "q975": 1.87166775
+    },
+    "EMOM": {
+      "q025": -1.725919,
+      "median": -0.7470875,
+      "q975": 0.20738562499999968
+    },
+    "work_z": {
+      "q025": -0.7714622,
+      "median": -0.17422300000000002,
+      "q975": 0.42592162499999964
+    },
+    "duration_z": {
+      "q025": -1.1352600000000002,
+      "median": -0.5721125,
+      "q975": -0.018824317500000024
+    }
+  },
+  "collinearity": {
+    "condition_number": 3.4275212672906514,
+    "duration_workout_correlations": {
+      "FT": -0.47866842828116635,
+      "EMOM": 0.6879261107052568
+    },
+    "duration_work_correlation": 0.3550392992736066,
+    "vif": {
+      "FT": 1.419011462219847,
+      "EMOM": 2.28350698795235,
+      "work_z": 1.3347923444105008,
+      "duration_z": 2.655966929046643
+    }
+  },
+  "diagnostics": {
+    "max_rhat": 1.00223,
+    "min_ess_bulk": 1980.42,
+    "min_ess_tail": 2643.02,
+    "divergences": 0,
+    "max_treedepth_observed": 7,
+    "treedepth_hits": 0,
+    "minimum_ebfmi": 0.6609559553187615
+  },
+  "full_sample_relaxed_primary_vpc": {
+    "q025": 0.106549825,
+    "median": 0.370808,
+    "q975": 0.604943625
+  }
+}

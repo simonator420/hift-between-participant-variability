@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the Zenodo record for this analysis package."
+type: software
+title: "Between-participant variability in matched-load HIFT: Analysis code and aggregate results"
+authors:
+  - family-names: Salaj
+    given-names: Šimon
+version: "1.0.0"
+license: MIT
+abstract: "Analysis code and aggregate numerical results for a Bayesian secondary analysis of between-participant variability in matched-load high-intensity functional training."

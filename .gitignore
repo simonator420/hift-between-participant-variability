@@ -1,0 +1,17 @@
+data/raw/
+data/derived/
+**/fits/
+*.pyc
+__pycache__/
+.venv/
+analysis/models/*.hpp
+analysis/models/*.o
+
+# Local participant-level and intermediate outputs
+/revision/
+/outputs/
+**/participant_id_mapping.csv
+**/Fig2_observed_session_values.csv
+**/*posterior_draws*.csv
+**/*participant_predictions*.csv
+**/*individual_draws*.csv

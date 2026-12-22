@@ -1,0 +1,20 @@
+row_label,overall,AMRAP,FT,EMOM
+"Participants, n",25,-,-,-
+"Men / women, n",15 / 10,-,-,-
+"Age, years",34.24 (8.24),,,
+"Height, cm",170.79 (9.89),,,
+"Body mass, kg",73.67 (13.79),,,
+"Push-press 1RM, kg",68.40 (18.42),,,
+Push-press 1RM / body mass,0.93 (0.19),,,
+"Functional-fitness experience, months",46.40 (38.87),,,
+AMRAP repetitions,174.08 (25.47),,,
+"FT completion time, s",677.84 (30.84),,,
+"RPE (a.u.), median [IQR]",,8 [7 to 8],8 [7 to 9],7 [6 to 7]
+"Lactate pre, mmol/L",,2.41 (0.67),2.21 (0.83),2.13 (0.82)
+"Lactate post, mmol/L",,10.76 (2.79),11.94 (3.37),8.62 (2.80)
+"CMJ pre, cm",,35.43 (6.53),35.89 (7.24),35.31 (6.91)
+"CMJ post, cm",,33.90 (6.45),34.66 (7.02),34.42 (6.71)
+"Mean HR, beats/min",,165.16 (13.01),165.56 (11.96),162.16 (11.13)
+"Maximum HR, beats/min",,179.28 (12.26),181.04 (11.76),178.96 (11.08)
+"RMSSD pre, ms",,61.52 (10.41),58.92 (6.87),63.40 (8.62)
+"RMSSD post, ms",,43.16 (14.33),33.08 (12.49),32.40 (11.29)

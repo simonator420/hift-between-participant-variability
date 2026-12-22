@@ -1,0 +1,20 @@
+{
+  "title": "Between-participant variability in matched-load HIFT: Analysis code and aggregate results",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Salaj, Šimon"
+    }
+  ],
+  "description": "Analysis code and aggregate numerical results for the Bayesian secondary analysis of perceptual and physiological responses to matched-load high-intensity functional training. The participant-level source data are available separately from the original Figshare deposit (doi:10.6084/m9.figshare.25858906.v1).",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "keywords": [
+    "high-intensity functional training",
+    "perceived exertion",
+    "blood lactate",
+    "Bayesian multilevel model",
+    "variance partition coefficient"
+  ]
+}

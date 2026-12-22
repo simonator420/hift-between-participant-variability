@@ -1,0 +1,262 @@
+{
+  "RPE_by_workout": [
+    {
+      "workout": "AMRAP",
+      "category": 5,
+      "observed_count": 1,
+      "replicated_q025": 0.0,
+      "replicated_median": 1.0,
+      "replicated_q975": 4.0
+    },
+    {
+      "workout": "AMRAP",
+      "category": 6,
+      "observed_count": 4,
+      "replicated_q025": 1.0,
+      "replicated_median": 4.0,
+      "replicated_q975": 9.0
+    },
+    {
+      "workout": "AMRAP",
+      "category": 7,
+      "observed_count": 7,
+      "replicated_q025": 3.0,
+      "replicated_median": 8.0,
+      "replicated_q975": 13.0
+    },
+    {
+      "workout": "AMRAP",
+      "category": 8,
+      "observed_count": 12,
+      "replicated_q025": 3.0,
+      "replicated_median": 8.0,
+      "replicated_q975": 13.0
+    },
+    {
+      "workout": "AMRAP",
+      "category": 9,
+      "observed_count": 1,
+      "replicated_q025": 0.0,
+      "replicated_median": 3.0,
+      "replicated_q975": 7.0
+    },
+    {
+      "workout": "AMRAP",
+      "category": 10,
+      "observed_count": 0,
+      "replicated_q025": 0.0,
+      "replicated_median": 0.0,
+      "replicated_q975": 2.0
+    },
+    {
+      "workout": "FT",
+      "category": 5,
+      "observed_count": 0,
+      "replicated_q025": 0.0,
+      "replicated_median": 0.0,
+      "replicated_q975": 2.0
+    },
+    {
+      "workout": "FT",
+      "category": 6,
+      "observed_count": 1,
+      "replicated_q025": 0.0,
+      "replicated_median": 2.0,
+      "replicated_q975": 6.0
+    },
+    {
+      "workout": "FT",
+      "category": 7,
+      "observed_count": 6,
+      "replicated_q025": 2.0,
+      "replicated_median": 5.0,
+      "replicated_q975": 11.0
+    },
+    {
+      "workout": "FT",
+      "category": 8,
+      "observed_count": 11,
+      "replicated_q025": 4.0,
+      "replicated_median": 10.0,
+      "replicated_q975": 15.0
+    },
+    {
+      "workout": "FT",
+      "category": 9,
+      "observed_count": 6,
+      "replicated_q025": 1.0,
+      "replicated_median": 6.0,
+      "replicated_q975": 11.0
+    },
+    {
+      "workout": "FT",
+      "category": 10,
+      "observed_count": 1,
+      "replicated_q025": 0.0,
+      "replicated_median": 1.0,
+      "replicated_q975": 4.0
+    },
+    {
+      "workout": "EMOM",
+      "category": 5,
+      "observed_count": 3,
+      "replicated_q025": 0.0,
+      "replicated_median": 3.0,
+      "replicated_q975": 7.0
+    },
+    {
+      "workout": "EMOM",
+      "category": 6,
+      "observed_count": 9,
+      "replicated_q025": 3.0,
+      "replicated_median": 7.0,
+      "replicated_q975": 13.0
+    },
+    {
+      "workout": "EMOM",
+      "category": 7,
+      "observed_count": 9,
+      "replicated_q025": 3.0,
+      "replicated_median": 8.0,
+      "replicated_q975": 13.0
+    },
+    {
+      "workout": "EMOM",
+      "category": 8,
+      "observed_count": 1,
+      "replicated_q025": 1.0,
+      "replicated_median": 5.0,
+      "replicated_q975": 10.0
+    },
+    {
+      "workout": "EMOM",
+      "category": 9,
+      "observed_count": 3,
+      "replicated_q025": 0.0,
+      "replicated_median": 1.0,
+      "replicated_q975": 4.0
+    },
+    {
+      "workout": "EMOM",
+      "category": 10,
+      "observed_count": 0,
+      "replicated_q025": 0.0,
+      "replicated_median": 0.0,
+      "replicated_q975": 1.0
+    }
+  ],
+  "Lactate_by_workout": [
+    {
+      "workout": "AMRAP",
+      "statistic": "mean",
+      "observed": 10.76,
+      "replicated_q025": 9.645907280000001,
+      "replicated_median": 10.8414058,
+      "replicated_q975": 12.22913234
+    },
+    {
+      "workout": "AMRAP",
+      "statistic": "sd",
+      "observed": 2.793892147763284,
+      "replicated_q025": 2.209267402684235,
+      "replicated_median": 3.152638830089713,
+      "replicated_q975": 4.504803262604019
+    },
+    {
+      "workout": "AMRAP",
+      "statistic": "min",
+      "observed": 6.7,
+      "replicated_q025": 4.205411,
+      "replicated_median": 5.86695,
+      "replicated_q975": 7.49899775
+    },
+    {
+      "workout": "AMRAP",
+      "statistic": "max",
+      "observed": 17.1,
+      "replicated_q025": 14.35309,
+      "replicated_median": 18.116799999999998,
+      "replicated_q975": 25.02763749999999
+    },
+    {
+      "workout": "FT",
+      "statistic": "mean",
+      "observed": 11.936,
+      "replicated_q025": 10.646671849999999,
+      "replicated_median": 11.9764722,
+      "replicated_q975": 13.522238889999997
+    },
+    {
+      "workout": "FT",
+      "statistic": "sd",
+      "observed": 3.369579597912278,
+      "replicated_q025": 2.490615150621156,
+      "replicated_median": 3.5642777051807273,
+      "replicated_q975": 5.101625317577771
+    },
+    {
+      "workout": "FT",
+      "statistic": "min",
+      "observed": 6.2,
+      "replicated_q025": 4.5563465,
+      "replicated_median": 6.403835,
+      "replicated_q975": 8.1946395
+    },
+    {
+      "workout": "FT",
+      "statistic": "max",
+      "observed": 20.7,
+      "replicated_q025": 16.01828,
+      "replicated_median": 20.241149999999998,
+      "replicated_q975": 28.3182475
+    },
+    {
+      "workout": "EMOM",
+      "statistic": "mean",
+      "observed": 8.624,
+      "replicated_q025": 7.657452799999998,
+      "replicated_median": 8.5923318,
+      "replicated_q975": 9.70402802
+    },
+    {
+      "workout": "EMOM",
+      "statistic": "sd",
+      "observed": 2.7951267114986638,
+      "replicated_q025": 1.830038509834006,
+      "replicated_median": 2.574565520498158,
+      "replicated_q975": 3.719982059072135
+    },
+    {
+      "workout": "EMOM",
+      "statistic": "min",
+      "observed": 4.5,
+      "replicated_q025": 3.1703437500000002,
+      "replicated_median": 4.569725,
+      "replicated_q975": 5.880761
+    },
+    {
+      "workout": "EMOM",
+      "statistic": "max",
+      "observed": 14.5,
+      "replicated_q025": 11.590142499999999,
+      "replicated_median": 14.68625,
+      "replicated_q975": 20.8790125
+    }
+  ],
+  "between_participant": [
+    {
+      "outcome": "RPE",
+      "observed_sd_of_participant_means": 0.8050764858994133,
+      "replicated_q025": 0.5827775129752604,
+      "replicated_median": 0.8050764858994133,
+      "replicated_q975": 1.0279609384871229
+    },
+    {
+      "outcome": "Lactate",
+      "observed_sd_of_participant_means": 2.4699865046864797,
+      "replicated_q025": 1.8139712771879994,
+      "replicated_median": 2.521534184874235,
+      "replicated_q975": 3.383920659121454
+    }
+  ]
+}

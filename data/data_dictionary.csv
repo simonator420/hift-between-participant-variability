@@ -1,0 +1,30 @@
+variable,description,unit
+id,"Source workbook participant code; generated locally, not distributed",code
+workout,"AMRAP, FT, or EMOM",category
+sex,Recorded sex,category
+sex_source,Sex code in source workbook,category
+age_years,Age,years
+height_cm,Height,cm
+body_mass_kg,Body mass,kg
+push_press_1rm_kg,Push-press one-repetition maximum,kg
+relative_push_press,Push-press 1RM divided by body mass,ratio
+experience_months,Functional-fitness experience,months
+predicted_hr_max,Age-predicted maximum heart rate from source workbook,beats/min
+work_repetitions,AMRAP repetitions used as prescribed-work covariate,repetitions
+ft_time_seconds,FT completion time,seconds
+emom_round_density,EMOM rounds as recorded in source workbook,rounds
+rpe,Session rating of perceived exertion,CR-10 arbitrary units
+lactate_pre,Pre-workout lactate after warm-up,mmol/L
+lactate_post,Post-workout lactate,mmol/L
+cmj_pre,Pre-workout countermovement jump height,cm
+cmj_post,Post-workout countermovement jump height,cm
+cmj_change,Pre minus post countermovement jump height,cm
+hrv_pre,Pre-workout RMSSD,ms
+hrv_post,Post-workout RMSSD,ms
+hr_mean,Mean heart rate,beats/min
+hr_max,Maximum heart rate,beats/min
+work_repetitions_z,Standardised AMRAP repetitions,sample SD
+experience_months_z,Standardised experience,sample SD
+relative_push_press_z,Standardised relative strength,sample SD
+sex_woman,Woman indicator,0/1
+primary_complete_case,Participant has data for all three formats,Boolean
